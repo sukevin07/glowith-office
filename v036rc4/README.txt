@@ -1,0 +1,1 @@
+V0.3.6 RC4 Aurora Glass. Deploy to /v036rc4/. Independent localStorage namespace. Import fictional demo backup. Browser acceptance pending.
