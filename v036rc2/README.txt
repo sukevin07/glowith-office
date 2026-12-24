@@ -1,0 +1,1 @@
+V0.3.6 RC2 — inline editing. Deploy separately to v036rc2. Demo data only. Browser acceptance pending.
