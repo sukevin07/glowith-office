@@ -1,0 +1,1 @@
+V0.3.4 RC3 — test only. Fresh storage keys; restore known-good v007 backup manually. Node storage unit tests passed; browser tests blocked by environment. No real authentication. Do not use real data.
